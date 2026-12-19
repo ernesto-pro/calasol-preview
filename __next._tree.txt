@@ -3,4 +3,4 @@
 :HL["/calasol-preview/_next/static/media/fraunces_italic-s.p.2t4dtxp3bprsa.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/calasol-preview/_next/static/media/fraunces_roman-s.p.0ns9cwgdv0jja.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"SskUUgcTDQfENFRYU2n84","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"S21UfdBIwRmoaiHL84u5G","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
