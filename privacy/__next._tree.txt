@@ -4,4 +4,4 @@
 :HL["/calasol-preview/_next/static/media/fraunces_roman-s.p.0ns9cwgdv0jja.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"privacy","h":64,"c":"$Q2"}]]
-0:{"b":"S21UfdBIwRmoaiHL84u5G","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"YlYs79-4eIMjlWBnUnj3z","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
