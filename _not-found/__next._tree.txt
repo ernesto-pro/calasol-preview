@@ -1,4 +1,4 @@
-:HL["/calasol-preview/_next/static/chunks/3cl19_tgr481h.css","style"]
+:HL["/calasol-preview/_next/static/chunks/30u3xylsql3zd.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/calasol-preview/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"98OoUCgFALBa3AaV_leBo","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"SskUUgcTDQfENFRYU2n84","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,8 +1,8 @@
-:HL["/calasol-preview/_next/static/chunks/3cl19_tgr481h.css","style"]
+:HL["/calasol-preview/_next/static/chunks/30u3xylsql3zd.css","style"]
 :HL["/calasol-preview/_next/static/media/78eb2d37ccba2007-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/calasol-preview/_next/static/media/fraunces_italic-s.p.2t4dtxp3bprsa.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/calasol-preview/_next/static/media/fraunces_roman-s.p.0ns9cwgdv0jja.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/calasol-preview/media/eventi-5-1600.webp","image",{"imageSrcSet":"/calasol-preview/media/eventi-5-600.webp 600w, /calasol-preview/media/eventi-5-900.webp 900w, /calasol-preview/media/eventi-5-1200.webp 1200w, /calasol-preview/media/eventi-5-1600.webp 1600w","imageSizes":"100vw","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"contatti","h":64,"c":"$Q2"}]]
-0:{"b":"98OoUCgFALBa3AaV_leBo","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"SskUUgcTDQfENFRYU2n84","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
